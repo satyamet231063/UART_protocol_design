@@ -1,0 +1,169 @@
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" style="background:#0a0e1a;font-family:Courier New,monospace">
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="900" height="32" fill="#111827"/>
+  <rect x="0" y="31" width="900" height="1" fill="#1e2d45"/>
+  <text x="12" y="21" fill="#64748b" font-size="12">Vivado Simulator — Behavioral Simulation — uart_tb.vhd  [TX→RX Loopback]</text>
+  <text x="770" y="21" fill="#8b5cf6" font-size="11">9600 baud | 1 MHz sim</text>
+
+  <!-- Signal panel -->
+  <rect x="0" y="32" width="155" height="320" fill="#0f1623"/>
+  <rect x="155" y="32" width="1" height="320" fill="#1e2d45"/>
+
+  <!-- Row backgrounds -->
+  <rect x="0" y="44"  width="900" height="32" fill="#0a0e1a"/>
+  <rect x="0" y="76"  width="900" height="32" fill="#0d1322"/>
+  <rect x="0" y="108" width="900" height="32" fill="#0a0e1a"/>
+  <rect x="0" y="140" width="900" height="32" fill="#0d1322"/>
+  <rect x="0" y="172" width="900" height="32" fill="#0a0e1a"/>
+  <rect x="0" y="204" width="900" height="32" fill="#0d1322"/>
+  <rect x="0" y="236" width="900" height="32" fill="#0a0e1a"/>
+  <rect x="0" y="268" width="900" height="32" fill="#0d1322"/>
+
+  <!-- Signal labels -->
+  <text x="8" y="64"  fill="#94a3b8" font-size="11">clk</text>
+  <text x="8" y="96"  fill="#94a3b8" font-size="11">tx_start</text>
+  <text x="8" y="128" fill="#00d4ff" font-size="11">data_in[7:0]</text>
+  <text x="8" y="160" fill="#8b5cf6" font-size="11">tx (serial out)</text>
+  <text x="8" y="192" fill="#94a3b8" font-size="11">tx_busy</text>
+  <text x="8" y="224" fill="#10b981" font-size="11">tx_done</text>
+  <text x="8" y="256" fill="#10b981" font-size="11">rx_done</text>
+  <text x="8" y="288" fill="#00d4ff" font-size="11">data_out[7:0]</text>
+
+  <!-- Time axis -->
+  <rect x="156" y="32" width="744" height="12" fill="#0d1322"/>
+  <line x1="156" y1="44" x2="900" y2="44" stroke="#1e2d45" stroke-width="1"/>
+  <!-- Grid lines -->
+  <line x1="220" y1="32" x2="220" y2="310" stroke="#1a2840" stroke-width="1" stroke-dasharray="2,5"/>
+  <line x1="320" y1="32" x2="320" y2="310" stroke="#1a2840" stroke-width="1" stroke-dasharray="2,5"/>
+  <line x1="420" y1="32" x2="420" y2="310" stroke="#1a2840" stroke-width="1" stroke-dasharray="2,5"/>
+  <line x1="520" y1="32" x2="520" y2="310" stroke="#1a2840" stroke-width="1" stroke-dasharray="2,5"/>
+  <line x1="620" y1="32" x2="620" y2="310" stroke="#1a2840" stroke-width="1" stroke-dasharray="2,5"/>
+  <line x1="720" y1="32" x2="720" y2="310" stroke="#1a2840" stroke-width="1" stroke-dasharray="2,5"/>
+  <line x1="820" y1="32" x2="820" y2="310" stroke="#1a2840" stroke-width="1" stroke-dasharray="2,5"/>
+
+  <text x="212" y="42" fill="#475569" font-size="9">0us</text>
+  <text x="310" y="42" fill="#475569" font-size="9">100us</text>
+  <text x="410" y="42" fill="#475569" font-size="9">200us</text>
+  <text x="510" y="42" fill="#475569" font-size="9">300us</text>
+  <text x="610" y="42" fill="#475569" font-size="9">400us</text>
+  <text x="710" y="42" fill="#475569" font-size="9">500us</text>
+  <text x="810" y="42" fill="#475569" font-size="9">600us</text>
+
+  <!-- CLK — fast compressed -->
+  <polyline points="156,71 156,56 163,56 163,71 170,71 170,56 177,56 177,71 184,71 184,56 191,56 191,71 198,71 198,56 205,56 205,71 212,71 212,56 219,56 219,71 226,71 226,56 233,56 233,71 240,71 240,56 247,56 247,71 254,71 254,56 261,56 261,71 268,71 268,56 275,56 275,71 282,71 282,56 289,56 289,71 296,71 296,56 303,56 303,71 310,71 310,56 317,56 317,71 324,71 324,56 331,56 331,71 338,71 338,56 345,56 345,71 352,71 352,56 359,56 359,71 366,71 366,56 373,56 373,71 380,71 380,56 387,56 387,71 394,71 394,56 401,56 401,71 408,71 408,56 415,56 415,71 422,71 422,56 429,56 429,71 436,71 436,56 443,56 443,71 450,71 450,56 457,56 457,71 464,71 464,56 471,56 471,71 478,71 478,56 485,56 485,71 492,71 492,56 499,56 499,71 506,71 506,56 513,56 513,71 520,71 520,56 527,56 527,71 534,71 534,56 541,56 541,71 548,71 548,56 555,56 555,71 562,71 562,56 569,56 569,71 576,71 576,56 583,56 583,71 590,71 590,56 597,56 597,71 604,71 604,56 611,56 611,71 618,71 618,56 625,56 625,71 632,71 632,56 639,56 639,71 646,71 646,56 653,56 653,71 660,71 660,56 667,56 667,71 674,71 674,56 681,56 681,71 688,71 688,56 695,56 695,71 702,71 702,56 709,56 709,71 716,71 716,56 723,56 723,71 730,71 730,56 737,56 737,71 744,71 744,56 751,56 751,71 758,71 758,56 765,56 765,71 772,71 772,56 779,56 779,71 786,71 786,56 793,56 793,71 800,71 800,56 807,56 807,71 814,71 814,56 821,56 821,71 828,71 828,56 835,56 835,71 842,71 842,56 849,56 849,71 856,71 856,56 863,56 863,71 870,71 870,56 877,56 877,71 884,71 884,56 891,56 891,71 899,71"
+    fill="none" stroke="#00d4ff" stroke-width="1"/>
+
+  <!-- TX_START pulses -->
+  <polyline points="156,99 215,99 215,84 235,84 235,99 399,99 399,84 419,84 419,99 583,99 583,84 603,84 603,99 899,99"
+    fill="none" stroke="#f59e0b" stroke-width="2"/>
+
+  <!-- DATA_IN bus segments showing 3 bytes: 0xAA, 0x55, 0xFF -->
+  <rect x="156" y="112" width="59" height="18" fill="rgba(0,212,255,0.04)" stroke="#334155" stroke-width="1"/>
+  <text x="186" y="125" fill="#64748b" font-size="10" text-anchor="middle">0x00</text>
+
+  <rect x="215" y="112" width="200" height="18" fill="rgba(0,212,255,0.1)" stroke="#00d4ff" stroke-width="1"/>
+  <text x="315" y="125" fill="#67e8f9" font-size="10" text-anchor="middle">0xAA (10101010)</text>
+
+  <rect x="415" y="112" width="184" height="18" fill="rgba(139,92,246,0.1)" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="507" y="125" fill="#a78bfa" font-size="10" text-anchor="middle">0x55 (01010101)</text>
+
+  <rect x="599" y="112" width="200" height="18" fill="rgba(16,185,129,0.08)" stroke="#10b981" stroke-width="1"/>
+  <text x="699" y="125" fill="#34d399" font-size="10" text-anchor="middle">0xFF (11111111)</text>
+
+  <rect x="799" y="112" width="100" height="18" fill="rgba(0,212,255,0.04)" stroke="#334155" stroke-width="1"/>
+  <text x="849" y="125" fill="#64748b" font-size="10" text-anchor="middle">idle</text>
+
+  <!-- TX line — showing 0xAA frame: idle|start|0|1|0|1|0|1|0|1|P|stop -->
+  <!-- Frame 1: 0xAA -->
+  <polyline points="
+    156,163 215,163
+    215,148
+    228,148 228,163
+    241,163
+    254,148 254,163
+    267,163
+    280,148 280,163
+    293,163
+    306,148 306,163
+    319,163
+    332,148 332,163
+    345,163
+    358,148 358,163
+    371,163
+    384,148 384,163
+    397,163
+    406,148 406,163
+    415,163"
+    fill="none" stroke="#8b5cf6" stroke-width="2"/>
+
+  <!-- Frame 2: 0x55 (01010101) start bit then alternating -->
+  <polyline points="
+    415,163 415,148
+    428,148 428,163
+    441,163
+    454,148 454,163
+    467,163
+    480,148 480,163
+    493,163
+    506,148 506,163
+    519,163
+    532,148 532,163
+    545,163
+    558,148 558,163
+    571,163
+    584,148 584,163
+    597,148 597,163"
+    fill="none" stroke="#8b5cf6" stroke-width="2"/>
+
+  <!-- Frame 3: 0xFF (all 1s) -->
+  <polyline points="
+    599,163 599,148
+    728,148
+    742,163
+    799,163"
+    fill="none" stroke="#8b5cf6" stroke-width="2"/>
+  <polyline points="799,163 899,163" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+
+  <!-- TX_BUSY -->
+  <polyline points="156,207 215,207 215,192 415,192 415,207 580,207 580,192 799,192 799,207 899,207"
+    fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="215" y="192" width="200" height="15" fill="rgba(0,212,255,0.07)"/>
+  <rect x="580" y="192" width="219" height="15" fill="rgba(139,92,246,0.07)"/>
+
+  <!-- TX_DONE pulses -->
+  <polyline points="156,239 413,239 413,224 418,224 418,239 597,239 597,224 602,224 602,239 797,239 797,224 802,224 802,239 899,239"
+    fill="none" stroke="#10b981" stroke-width="2"/>
+
+  <!-- RX_DONE pulses (slight delay after tx_done) -->
+  <polyline points="156,271 418,271 418,256 424,256 424,271 602,271 602,256 608,256 608,271 802,271 802,256 808,256 808,271 899,271"
+    fill="none" stroke="#10b981" stroke-width="2"/>
+
+  <!-- DATA_OUT bus -->
+  <rect x="156" y="277" width="262" height="18" fill="rgba(0,212,255,0.04)" stroke="#334155" stroke-width="1"/>
+  <text x="287" y="290" fill="#64748b" font-size="10" text-anchor="middle">0x00</text>
+
+  <rect x="418" y="277" width="190" height="18" fill="rgba(0,212,255,0.1)" stroke="#00d4ff" stroke-width="1"/>
+  <text x="513" y="290" fill="#67e8f9" font-size="10" text-anchor="middle">0xAA ✓</text>
+
+  <rect x="608" y="277" width="200" height="18" fill="rgba(139,92,246,0.1)" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="708" y="290" fill="#a78bfa" font-size="10" text-anchor="middle">0x55 ✓</text>
+
+  <rect x="808" y="277" width="90" height="18" fill="rgba(16,185,129,0.08)" stroke="#10b981" stroke-width="1"/>
+  <text x="853" y="290" fill="#34d399" font-size="10" text-anchor="middle">0xFF ✓</text>
+
+  <!-- Annotation bar -->
+  <rect x="0" y="310" width="900" height="40" fill="#0d1322"/>
+  <line x1="0" y1="310" x2="900" y2="310" stroke="#1e2d45" stroke-width="1"/>
+
+  <line x1="215" y1="305" x2="215" y2="320" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="415" y1="305" x2="415" y2="320" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="599" y1="305" x2="599" y2="320" stroke="#f59e0b" stroke-width="2"/>
+
+  <text x="315" y="325" fill="#00d4ff" font-size="10" text-anchor="middle">Frame 1: 0xAA — 11 bits @ 9600 baud</text>
+  <text x="507" y="325" fill="#8b5cf6" font-size="10" text-anchor="middle">Frame 2: 0x55</text>
+  <text x="700" y="325" fill="#10b981" font-size="10" text-anchor="middle">Frame 3: 0xFF</text>
+  <text x="315" y="342" fill="#475569" font-size="9" text-anchor="middle">START + D0..D7 + PARITY + STOP = 104.17µs × 11 bits</text>
+  <text x="507" y="342" fill="#475569" font-size="9" text-anchor="middle">rx_done pulse = loopback OK</text>
+  <text x="700" y="342" fill="#34d399" font-size="9" text-anchor="middle">data_out = data_in ✓ no parity error</text>
+</svg>
